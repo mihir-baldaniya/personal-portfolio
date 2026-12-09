@@ -230,6 +230,7 @@ h3 {
 }
 .hero-photo {
   align-self: center;
+   border-raduis:15px;
 }
 /* Placeholder photo box with initials */
 .photo-box {
@@ -240,6 +241,7 @@ h3 {
   place-items: center;
   position: relative;
   overflow: hidden;
+   border-raduis:15px;
 }
 .photo-box span {
   color: #c4c4bd;
